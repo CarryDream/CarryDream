@@ -1,7 +1,7 @@
 <a href="https://github.com/CarryDream"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="CarryDream — Full Stack Developer &amp; AI Explorer — Desktop Apps / 3D Web / Dev Tools"></picture></a>
 
 <!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 64 / Top languages: TypeScript 63.5%, JavaScript 22.2%, C# 7.5%, Rust 5.1%, Java 1.2%, Python 0.5% / Stats: Repositories 27 (Original 13, Forked 14); Commits 93 (CarryDream.github.io 27, StarRoam 21, bing-wallpaper-pro 20, 8 others 25); Releases 8 (weiguang 6, WPF.DBF 1, cpa-quota-widget 1); Stars 3 (WPF.DBF 2, exam-calendar 1)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 64 / Top languages: TypeScript 62.6%, JavaScript 21.9%, C# 7.4%, Rust 5.0%, Python 1.9%, Java 1.1% / Stats: Repositories 27 (Original 13, Forked 14); Commits 93 (CarryDream.github.io 27, StarRoam 21, bing-wallpaper-pro 20, 8 others 25); Releases 8 (weiguang 6, WPF.DBF 1, cpa-quota-widget 1); Stars 3 (WPF.DBF 2, exam-calendar 1)"></picture>
 <!-- github:end -->
 
 <!-- projects:start -->
