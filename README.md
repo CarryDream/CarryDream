@@ -1,19 +1,68 @@
-<a href="https://github.com/CarryDream"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="CarryDream — Full Stack Developer &amp; AI Explorer — Desktop Apps / 3D Web / Dev Tools"></picture></a>
+### Hi, I'm Jacob · `@CarryDream`
 
-<!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 64 / Top languages: TypeScript 62.6%, JavaScript 21.9%, C# 7.4%, Rust 5.0%, Python 1.9%, Java 1.1% / Stats: Repositories 27 (Original 13, Forked 14); Commits 93 (CarryDream.github.io 27, StarRoam 21, bing-wallpaper-pro 20, 8 others 25); Releases 8 (weiguang 6, WPF.DBF 1, cpa-quota-widget 1); Stars 3 (WPF.DBF 2, exam-calendar 1)"></picture>
-<!-- github:end -->
+**Full-Stack Developer & AI Explorer** · Shanghai, China
 
-<!-- projects:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects — 7 projects"></picture>
-<a href="https://github.com/CarryDream/weiguang"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-weiguang-dark.svg"><img src="assets/tile-weiguang-light.svg" width="100%" alt="weiguang — Windows Desktop Companion, Live · v0.1.28, Windows / Web"></picture></a><a href="https://github.com/CarryDream/StarRoam"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-starroam-dark.svg"><img src="assets/tile-starroam-light.svg" width="50%" alt="StarRoam — 3D Space Rolling Game, WebGL, TypeScript"></picture></a><a href="https://github.com/CarryDream/cpa-quota-widget"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-cpa-quota-widget-dark.svg"><img src="assets/tile-cpa-quota-widget-light.svg" width="50%" alt="cpa-quota-widget — Desktop Quota HUD, v0.1.0, Rust / Tauri"></picture></a><a href="https://github.com/CarryDream/bing-wallpaper-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-bing-wallpaper-pro-dark.svg"><img src="assets/tile-bing-wallpaper-pro-light.svg" width="50%" alt="bing-wallpaper-pro — Daily Wallpaper Client, Rust / Tauri"></picture></a><a href="https://github.com/CarryDream/supabase-keep-alive"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-supabase-keep-alive-dark.svg"><img src="assets/tile-supabase-keep-alive-light.svg" width="50%" alt="supabase-keep-alive — Multi-Project Keep-Alive, Python"></picture></a><a href="https://github.com/CarryDream/exam-calendar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-exam-calendar-dark.svg"><img src="assets/tile-exam-calendar-light.svg" width="50%" alt="exam-calendar — Exam Calendar Utility, Rust"></picture></a><a href="https://github.com/CarryDream/WPF.DBF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-wpf-dbf-dark.svg"><img src="assets/tile-wpf-dbf-light.svg" width="50%" alt="WPF.DBF — DBF / Excel Converter, v1.0, C# / WPF"></picture></a>
-<!-- projects:end -->
+I build lightweight desktop applications, interactive 3D web experiences, and pragmatic developer tooling — focusing on clean interfaces, native performance, and AI-assisted workflows.
 
-<!-- oss:start -->
-<!-- oss:end -->
+> [!NOTE]
+> Currently building **[weiguang](https://github.com/CarryDream/weiguang)** (a quiet desktop companion for Windows) alongside Rust / Tauri utilities and AI workflow tools.
 
-<!-- skills:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — Languages: TypeScript, JavaScript, Rust, Python, Go, Java, C# / Frontend &amp; 3D: React, Vue, Next.js, Tailwind CSS, HTML5 / CSS3, Three.js / Desktop &amp; Backend: Tauri, WPF, Node.js, Spring / Database: PostgreSQL, MongoDB, Redis, SQLite, MySQL / AI &amp; Agents: PyTorch, TensorFlow, LLM / Agent Tooling / Infrastructure &amp; Tools: Docker, Linux, AWS, Nginx, Git, GitHub Actions, VS Code"></picture>
-<!-- skills:end -->
+---
 
-<a href="https://github.com/CarryDream"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="CarryDream — github.com/CarryDream"></picture></a>
+### Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/CarryDream/weiguang">weiguang</a></strong>&nbsp; <code>Live · v0.1.28</code><br><br>
+      Minimal monochrome Windows desktop companion with subtle animations, todos, sticky notes, focus timer, and health reminders.<br><br>
+      <sub><code>Windows</code> <code>Desktop</code> · <a href="https://hiweiguang.xyz/">hiweiguang.xyz ↗</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/CarryDream/StarRoam">StarRoam</a></strong>&nbsp; <code>WebGL</code><br><br>
+      Browser-based 3D third-person space rolling-ball arcade game featuring neon tracks, physics obstacles, ghost replays, and a visual level workshop.<br><br>
+      <sub><code>TypeScript</code> <code>WebGL</code> <code>3D</code></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/CarryDream/cpa-quota-widget">cpa-quota-widget</a></strong>&nbsp; <code>v0.1.0</code><br><br>
+      Cross-platform floating desktop quota HUD for CPA / CLIProxyAPI with multi-platform tracking, privacy masking, and edge snapping.<br><br>
+      <sub><code>Rust</code> <code>Tauri</code> <code>TypeScript</code></sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/CarryDream/bing-wallpaper-pro">bing-wallpaper-pro</a></strong>&nbsp; <code>Windows</code><br><br>
+      Native Bing daily wallpaper desktop client with SQLite history archive, UHD fallback, system tray residency, and dual-monitor stitching.<br><br>
+      <sub><code>Rust</code> <code>Tauri</code> <code>SQLite</code> · <a href="https://zhaolei.cyou/">zhaolei.cyou ↗</a></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>More Utilities</strong> — keep-alive runner, exam calendar, DBF / Excel converter</summary>
+<br>
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **[supabase-keep-alive](https://github.com/CarryDream/supabase-keep-alive)** | Lightweight multi-project Supabase keep-alive runner with live status dashboard. | `Python` `GitHub Actions` |
+| **[exam-calendar](https://github.com/CarryDream/exam-calendar)** | Compact exam schedule & calendar management utility. | `Rust` |
+| **[WPF.DBF](https://github.com/CarryDream/WPF.DBF)** | Bidirectional DBF & Excel conversion tool with filtering and custom header export (`v1.0`). | `C#` `WPF` |
+
+</details>
+
+---
+
+### Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript` `Rust` `Python` `Go` `Java` `C#` |
+| **Frontend & 3D** | `React` `Vue` `Next.js` `Tailwind CSS` `WebGL` `HTML5 / CSS3` |
+| **Desktop & Backend** | `Tauri` `WPF` `Node.js` `Spring` |
+| **Data & Storage** | `PostgreSQL` `SQLite` `MongoDB` `Redis` `MySQL` |
+| **AI & Agents** | `PyTorch` `TensorFlow` `LLM Tooling` `Agent Workflows` |
+| **Infrastructure** | `Docker` `Linux` `AWS` `Nginx` `Git` `GitHub Actions` |
+
+---
+
+<sub>Shanghai, China · <a href="https://github.com/CarryDream">github.com/CarryDream</a> · <a href="https://hiweiguang.xyz/">hiweiguang.xyz</a> · <a href="https://zhaolei.cyou/">zhaolei.cyou</a> · Open to interesting ideas & collaborations.</sub>
