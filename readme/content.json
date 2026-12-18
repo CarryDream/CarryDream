@@ -1,0 +1,108 @@
+{
+  "user": "CarryDream",
+  "displayName": "CarryDream",
+  "location": "Shanghai",
+  "profileUrl": "https://github.com/CarryDream",
+  "profileLabel": "github.com/CarryDream",
+  "roles": [
+    "Full Stack Developer & AI Explorer",
+    "Desktop Apps / 3D Web / Dev Tools"
+  ],
+  "interests": [
+    "Full Stack",
+    "AI & Agents",
+    "Desktop Apps",
+    "Rust & Tauri",
+    "3D WebGL",
+    "Dev Tools",
+    "Automation"
+  ],
+  "featured": {
+    "name": "weiguang",
+    "repo": "CarryDream/weiguang",
+    "url": "https://github.com/CarryDream/weiguang",
+    "category": "Windows Desktop Companion",
+    "label": "Live",
+    "autoRelease": true,
+    "live": true,
+    "lang": "Windows / Web"
+  },
+  "projects": [
+    {
+      "name": "StarRoam",
+      "repo": "CarryDream/StarRoam",
+      "url": "https://github.com/CarryDream/StarRoam",
+      "category": "3D Space Rolling Game",
+      "label": "WebGL",
+      "lang": "TypeScript"
+    },
+    {
+      "name": "cpa-quota-widget",
+      "repo": "CarryDream/cpa-quota-widget",
+      "url": "https://github.com/CarryDream/cpa-quota-widget",
+      "category": "Desktop Quota HUD",
+      "label": "v0.1.0",
+      "autoRelease": true,
+      "lang": "Rust / Tauri"
+    },
+    {
+      "name": "bing-wallpaper-pro",
+      "repo": "CarryDream/bing-wallpaper-pro",
+      "url": "https://github.com/CarryDream/bing-wallpaper-pro",
+      "category": "Daily Wallpaper Client",
+      "label": "",
+      "lang": "Rust / Tauri"
+    },
+    {
+      "name": "supabase-keep-alive",
+      "repo": "CarryDream/supabase-keep-alive",
+      "url": "https://github.com/CarryDream/supabase-keep-alive",
+      "category": "Multi-Project Keep-Alive",
+      "label": "",
+      "lang": "Python"
+    },
+    {
+      "name": "exam-calendar",
+      "repo": "CarryDream/exam-calendar",
+      "url": "https://github.com/CarryDream/exam-calendar",
+      "category": "Exam Calendar Utility",
+      "label": "",
+      "lang": "Rust"
+    },
+    {
+      "name": "WPF.DBF",
+      "repo": "CarryDream/WPF.DBF",
+      "url": "https://github.com/CarryDream/WPF.DBF",
+      "category": "DBF / Excel Converter",
+      "label": "v1.0",
+      "autoRelease": true,
+      "lang": "C# / WPF"
+    }
+  ],
+  "skills": [
+    [
+      "Languages",
+      "TypeScript, JavaScript, Rust, Python, Go, Java, C#"
+    ],
+    [
+      "Frontend & 3D",
+      "React, Vue, Next.js, Tailwind CSS, HTML5 / CSS3, Three.js"
+    ],
+    [
+      "Desktop & Backend",
+      "Tauri, WPF, Node.js, Spring"
+    ],
+    [
+      "Database",
+      "PostgreSQL, MongoDB, Redis, SQLite, MySQL"
+    ],
+    [
+      "AI & Agents",
+      "PyTorch, TensorFlow, LLM / Agent Tooling"
+    ],
+    [
+      "Infrastructure & Tools",
+      "Docker, Linux, AWS, Nginx, Git, GitHub Actions, VS Code"
+    ]
+  ]
+}
